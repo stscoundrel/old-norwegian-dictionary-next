@@ -40,7 +40,7 @@
     "sass": "^1.108.2",
     "scandinavian-dictionary-crosslinker": "^0.7.0",
     "serwist": "^9.5.13",
-    "sitemap": "9.0.1",
+    "sitemap": "10.0.0",
     "slugify": "^1.6.9",
     "teljari": "^1.1.1"
   },
